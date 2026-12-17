@@ -5,6 +5,7 @@ date: 2020-10-25 011:37:00 +0000
 categories: serverless
 slug: 100daysofserverless
 canonical_url: 'https://miksimal.com/100daysofserverless'
+featured: true
 ---
 
 I recently completed my challenge of spending at least 1 hour a day learning about (serverless) cloud for 100 days <i>almost</i>* in a row.

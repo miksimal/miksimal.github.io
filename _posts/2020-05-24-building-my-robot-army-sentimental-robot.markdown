@@ -5,6 +5,7 @@ date:   2020-05-24 15:00:00 +0000
 categories: serverless
 slug: sentimental-robot
 canonical_url: 'https://miksimal.com/sentimental-robot'
+featured: true
 ---
 
 I recently completed a small project to get back into working with serverless and to learn about Amazon Comprehend.
