@@ -9,11 +9,12 @@ layout: default
 
   {{ content }}
 
-  {%- if site.posts.size > 0 -%}
+  {%- assign featured = site.posts | where: "featured", true -%}
+  {%- if featured.size > 0 -%}
     <ul class="post-list">
-      {%- for post in site.posts -%}
+      {%- for post in featured -%}
       <li>
-        <span class="post-meta"></span>
+        <span class="post-meta">{{ post.date | date: "%b %Y" }}</span>
         <h3>
           <a class="post-link" href="{{ post.url | relative_url }}">
             {{ post.title | escape }}
@@ -22,6 +23,7 @@ layout: default
       </li>
       {%- endfor -%}
     </ul>
+    <p><a href="{{ '/archive/' | relative_url }}">All posts &rarr;</a></p>
   {%- endif -%}
 
 </div>

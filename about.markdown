@@ -17,7 +17,9 @@ If you think something is great, terrible, prompts an idea, or you just want to 
 #### About me
 Here are some things I've been up to over the past few years:
 
-👨‍💻 **2019-now:** taught myself to code and started working as a software engineer (first in drone/security tech, then in fintech at [YouLend](https://youlend.com/)). I am excited about 'serverless and serviceful' architectures (see [this](https://martinfowler.com/articles/serverless.html), [this](https://www.infoq.com/articles/serverless-sea-change/#.W_lKKexTzFI.twitter), and [this](https://blenderphone.com/) for some background).
+🔭 **Now:** on a three-month sabbatical to work out what AI changes about product and engineering work, how worried to be about AI safety, and whether to found something or join something. See [what I'm doing now](/).
+
+👨‍💻 **2019-now:** taught myself to code and started working as a software engineer (first in drone/security tech, then in fintech at [YouLend](https://youlend.com/)). I later moved into product: first on the business side, then as platform product lead working on developer tooling and quality assurance, and most recently a hybrid product and engineering role leading a small team. I am excited about 'serverless and serviceful' architectures (see [this](https://martinfowler.com/articles/serverless.html), [this](https://www.infoq.com/articles/serverless-sea-change/#.W_lKKexTzFI.twitter), and [this](https://blenderphone.com/) for some background).
 
 🚀 **2017-2019:** joined [Aula Education](https://aula.education) as first non-programmer hire, resulting in a firehose of learning about enterprise sales, marketing, building software products, and venture capital as I led efforts to sign our first 10 university partnerships and helped scale the company from 6 to 50 employees.
 

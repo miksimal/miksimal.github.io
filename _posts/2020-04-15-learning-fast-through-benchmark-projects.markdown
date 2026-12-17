@@ -5,6 +5,7 @@ date:   2020-04-15 08:37:00 +0000
 categories: learning
 slug: learn-through-benchmark-projects
 canonical_url: 'https://miksimal.com/learn-through-benchmark-projects'
+featured: true
 ---
 
 ### The challenge with 'drilling down'
